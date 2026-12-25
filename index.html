@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;650&display=swap" rel="stylesheet">
 <style>
-:root{--tinta:#1c2320;--cinza:#56615b;--linha:#d3dad6;--fundo:#fff;--verde:#1f6242;--painel:#eef3f0;--erro:#8c3d0a}
+:root{color-scheme:dark;--tinta:#f2f4f3;--cinza:#a5aea9;--linha:#2b312e;--fundo:#000;--verde:#7cc9a0;--painel:#111513;--erro:#f2a578}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--fundo);color:var(--tinta);font:400 1.0625rem/1.6 Archivo,Arial,sans-serif}
@@ -32,8 +32,8 @@ nav a:first-child{margin-right:auto;font-weight:650}
 h1{font-size:clamp(2.5rem,6.2vw,4.5rem);line-height:1;letter-spacing:-.035em}
 .abertura p{max-width:34em;margin-top:26px;font-size:1.1875rem}
 .acoes{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:32px}
-.principal{background:var(--verde);color:#fff;padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:500}
-.principal:hover{background:#174b32}
+.principal{background:var(--verde);color:var(--fundo);padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:500}
+.principal:hover{background:#9bdab9}
 .avatar{display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:4px}
 section{padding:72px 0;border-top:1px solid var(--linha)}
 h2{font-size:2rem}
@@ -48,7 +48,7 @@ h3{font-size:1.375rem}
 .opcoes{display:flex;flex-wrap:wrap;gap:10px}
 .opcoes label{border:1px solid #8b9890;border-radius:4px;padding:9px 15px;cursor:pointer}
 .opcoes label:hover{border-color:var(--verde)}
-#p1:checked~.opcoes [for=p1],#p2:checked~.opcoes [for=p2],#p3:checked~.opcoes [for=p3]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+#p1:checked~.opcoes [for=p1],#p2:checked~.opcoes [for=p2],#p3:checked~.opcoes [for=p3]{background:var(--tinta);border-color:var(--tinta);color:var(--fundo)}
 #p1:focus-visible~.opcoes [for=p1],#p2:focus-visible~.opcoes [for=p2],#p3:focus-visible~.opcoes [for=p3]{outline:3px solid var(--verde);outline-offset:3px}
 .troca{display:none;grid-template-columns:1fr 1.25fr;margin-top:18px;background:var(--painel);border-radius:4px}
 #p1:checked~.t1,#p2:checked~.t2,#p3:checked~.t3{display:grid}
@@ -125,15 +125,6 @@ section{padding:56px 0}
         <p>A mesma ideia sem framework: servidor HTTP do próprio JDK, rotas escritas à mão e SQL com JDBC. Fiz para entender o que o Spring resolve por baixo dos panos.</p>
         <p class="usa">Java 21, HttpServer, JDBC, Jackson, H2</p>
         <p class="ver"><a href="https://github.com/chicao1125cap-lab/Livros.javaPuro">Ver código do Livros em Java puro</a></p>
-      </div>
-    </div>
-
-    <div class="projeto">
-      <h3>Sabores do Mundo</h3>
-      <div>
-        <p>Back-end de um site de receitas, em desenvolvimento. Guarda as contas, um catálogo de 2.000 receitas e os dados de cada pessoa, como favoritos e lista de compras.</p>
-        <p class="usa">Java 21, Spring Boot 3.5, Spring Security, PostgreSQL, Flyway, Docker</p>
-        <p class="ver"><a href="https://github.com/chicao1125cap-lab/Sabores-do-Mundo-Back-End">Ver código do Sabores do Mundo</a></p>
       </div>
     </div>
   </section>
